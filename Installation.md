@@ -1,10 +1,7 @@
-Installation
-============
-
 Edit `archive.conf` and run `./archive-setup.sh`
 
 archive.conf Variables
-----------------------
+======================
 | Variable | Usage | Example |
 | -------- | ----- | ------- |
 | `archive_name` | The name of the archive (will be propagated) | winzig-dak Example Archive |
